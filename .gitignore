@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+state/events.sqlite
+reports/*.md
+alerts/*.md

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SourceFirstCatalystEvent",
+  "type": "object",
+  "required": [
+    "event_id",
+    "date",
+    "theme_id",
+    "evidence_class",
+    "source_grade",
+    "event_type",
+    "evidence_summary",
+    "stage_impact",
+    "next_verification"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string"
+    },
+    "theme_id": {
+      "type": "string"
+    },
+    "theme_name": {
+      "type": "string"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source": {
+      "type": "object"
+    },
+    "evidence_class": {
+      "enum": [
+        "fact",
+        "inference",
+        "rumor",
+        "research_view",
+        "market_confirmation",
+        "risk_disconfirming"
+      ]
+    },
+    "source_grade": {
+      "enum": [
+        "S1_OFFICIAL_PRIMARY",
+        "S2_AUTHORIZED_OR_REPUTABLE",
+        "S3_RESEARCH_OR_DATA_VENDOR",
+        "S4_SOCIAL_DIFFUSION",
+        "S5_UNKNOWN_OR_UNVERIFIED"
+      ]
+    },
+    "event_type": {
+      "type": "string"
+    },
+    "evidence_summary": {
+      "type": "string"
+    },
+    "stage_impact": {
+      "type": "string"
+    },
+    "stage_from": {
+      "type": "string"
+    },
+    "stage_to": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "next_verification": {
+      "type": "string"
+    },
+    "risk_notes": {
+      "type": "string"
+    }
+  }
+}

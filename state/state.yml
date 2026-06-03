@@ -1,0 +1,22 @@
+version: 1
+last_run:
+  run_id: run_0a66f06088ab
+  date: '2026-06-03'
+  status: completed
+  events_appended: 3
+  alerts_generated: 3
+  updated_at: '2026-06-03T11:03:56+08:00'
+themes:
+  mlcc_domestic_substitution:
+    name: MLCC 国产替代 / 被动元件景气
+    current_stage: S5_risk_or_fade
+    previous_stage: S0_watch
+    last_stage_change_date: '2026-06-03'
+    support_event_ids:
+    - evt_62793612bc9f
+    - evt_baaee010516e
+    - evt_51ef8cbeb97c
+    open_questions:
+    - 继续寻找一手来源、交叉媒体报道、产业链反馈和后续市场确认。
+    - 寻找官方公告、原始文件、权威媒体、下游客户或经销商报价单交叉验证；未验证前不得写成事实。
+    - 确认风险来源是否可靠，检查是否存在更多降价、库存、订单疲软或需求回落证据。

@@ -1,0 +1,42 @@
+version: 1
+locale: zh-CN
+run:
+  timezone: Asia/Shanghai
+  lookback_hours: 30
+  report_language: zh-CN
+
+themes:
+  - id: mlcc_domestic_substitution
+    name: MLCC 国产替代 / 被动元件景气
+    stage: S0_watch
+    keywords:
+      must_any: [MLCC, 多层陶瓷电容, 被动元件, 风华高科, 三环集团, 国巨, 村田]
+      catalyst: [涨价函, 订单, 扩产, 产能利用率, 交期延长, AI服务器, 新能源车, 国产替代]
+      risk: [降价, 库存, 需求疲软, 产能过剩, 毛利率下滑]
+    assets:
+      - symbol: 000636.SZ
+        name: 风华高科
+        role: domestic_mlcc_supplier
+      - symbol: 300408.SZ
+        name: 三环集团
+        role: ceramic_components
+    sources:
+      official:
+        - name: 巨潮资讯
+          url: https://www.cninfo.com.cn/
+          grade: S1_OFFICIAL_PRIMARY
+        - name: 风华高科官网
+          url: https://www.fenghua-advanced.com/
+          grade: S2_AUTHORIZED_OR_REPUTABLE
+      media:
+        - name: 上海证券报
+          url: https://www.cnstock.com/
+          grade: S2_AUTHORIZED_OR_REPUTABLE
+      research:
+        - name: 券商研报摘要
+          url: manual://broker-research-notes
+          grade: S3_RESEARCH_OR_DATA_VENDOR
+      social_diffusion:
+        - name: 雪球
+          url: https://xueqiu.com/
+          grade: S4_SOCIAL_DIFFUSION

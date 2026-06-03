@@ -1,0 +1,30 @@
+version: 1
+alerts:
+  key_catalyst:
+    enabled: true
+    trigger_when:
+      evidence_class_any: [fact]
+      source_grade_any: [S1_OFFICIAL_PRIMARY, S2_AUTHORIZED_OR_REPUTABLE]
+      event_type_any: [order, price_increase, capacity_expansion, policy_support, earnings_guidance]
+    severity: high
+  stage_upgrade:
+    enabled: true
+    trigger_when:
+      stage_upgrade_min_steps: 1
+      source_grade_any: [S1_OFFICIAL_PRIMARY, S2_AUTHORIZED_OR_REPUTABLE, S3_RESEARCH_OR_DATA_VENDOR]
+    severity: medium
+  strong_rumor:
+    enabled: true
+    trigger_when:
+      evidence_class_any: [rumor]
+      social_mentions_min: 5
+      independent_social_sources_min: 2
+      contains_keywords_any: [涨价, 大单, 供不应求, 订单爆发]
+    severity: watch
+    note: Rumor alert must never be written as fact.
+  risk_disconfirming:
+    enabled: true
+    trigger_when:
+      evidence_class_any: [risk_disconfirming]
+      source_grade_any: [S1_OFFICIAL_PRIMARY, S2_AUTHORIZED_OR_REPUTABLE, S3_RESEARCH_OR_DATA_VENDOR]
+    severity: high

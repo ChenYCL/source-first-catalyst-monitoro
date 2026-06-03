@@ -1,0 +1,25 @@
+items:
+  - title: 样例：风华高科投资者关系活动记录表提及高端MLCC需求
+    url: sample://cninfo/fenghua-ir-20260603-runner
+    publisher: 巨潮资讯/公司公告样例
+    published_at: '2026-06-03T09:00:00+08:00'
+    source_grade: S1_OFFICIAL_PRIMARY
+    theme_id: mlcc_domestic_substitution
+    text: 公司IR记录提及高端MLCC在新能源车与服务器方向需求改善，但未直接给出涨价或大单。
+  - title: 样例：雪球讨论风华高科MLCC涨价传闻扩散
+    url: sample://xueqiu/mlcc-rumor-20260603-runner
+    publisher: 雪球样例
+    published_at: '2026-06-03T10:20:00+08:00'
+    source_grade: S4_SOCIAL_DIFFUSION
+    theme_id: mlcc_domestic_substitution
+    text: 多条社媒讨论称MLCC可能涨价和供不应求，但未附官方涨价函或客户确认。
+    metadata:
+      social_mentions: 8
+      independent_social_sources: 2
+  - title: 样例：被动元件库存压力提示
+    url: sample://research/mlcc-inventory-risk-20260603-runner
+    publisher: 券商研报摘要样例
+    published_at: '2026-06-03T13:30:00+08:00'
+    source_grade: S3_RESEARCH_OR_DATA_VENDOR
+    theme_id: mlcc_domestic_substitution
+    text: 研报提示部分通用型MLCC库存仍需消化，若需求恢复低于预期，价格弹性可能受限。

@@ -1,0 +1,11 @@
+stages:
+  S0_watch: monitored; no validated fresh catalyst
+  S1_source_point_found: credible source point found; impact uncertain
+  S2_catalyst_verified: source-backed catalyst verified and relevant
+  S3_diffusion: broad media/social/industry diffusion
+  S4_market_confirmation: price-volume-sector confirmation of attention
+  S5_risk_or_fade: risk disconfirmation, fade, or thesis weakening
+transition_principles:
+  - Do not upgrade from S0 to S2 without S1/S2 source evidence.
+  - Do not use S4 social diffusion as fact evidence.
+  - Risk disconfirmation can override catalyst upgrade.

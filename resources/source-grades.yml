@@ -1,0 +1,22 @@
+source_grades:
+  S1_OFFICIAL_PRIMARY:
+    weight: 1.00
+    examples: [exchange_filing, company_announcement, regulator, government, tender, patent, court]
+    strong_fact_allowed: true
+  S2_AUTHORIZED_OR_REPUTABLE:
+    weight: 0.80
+    examples: [company_website, official_media, reputable_financial_media, industry_association]
+    strong_fact_allowed: true
+  S3_RESEARCH_OR_DATA_VENDOR:
+    weight: 0.60
+    examples: [brokerage_report, data_vendor, expert_call_note]
+    strong_fact_allowed: false
+  S4_SOCIAL_DIFFUSION:
+    weight: 0.35
+    examples: [weibo, x, xueqiu, stock_forum, reddit, telegram, discord]
+    strong_fact_allowed: false
+    note: Social/forums are diffusion signals only.
+  S5_UNKNOWN_OR_UNVERIFIED:
+    weight: 0.10
+    examples: [anonymous_screenshot, copied_chat_log, unsourced_summary]
+    strong_fact_allowed: false
